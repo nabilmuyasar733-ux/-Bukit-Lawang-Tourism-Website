@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buku Booking Kamar</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+        body {
+            background: #f5f7fa;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        h1 {
+            background: #2c5f2d;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        .month {
+            padding: 15px 20px;
+            background: #97bc62;
+            font-size: 20px;
+            font-weight: bold;
+            color: #1a3a1b;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+            vertical-align: top;
+        }
+        th {
+            background: #f0f8f0;
+            font-weight: bold;
+            color: #2c5f2d;
+        }
+        tr:nth-child(even) {
+            background: #f9f9f9;
+        }
+        .note {
+            color: #555;
+            font-size: 14px;
+            margin-top: 5px;
+        }
+        .label {
+            display: inline-block;
+            background: #e8f5e9;
+            color: #2c5f2d;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 13px;
+            margin-right: 5px;
+        }
+        .add-btn {
+            margin: 20px;
+            text-align: center;
+        }
+        button {
+            background: #2c5f2d;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #1a3a1b;
+        }
+        @media (max-width: 600px) {
+            table { display: block; overflow-x: auto; }
+            th, td { padding: 8px; font-size: 14px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>📒 BUKU BOOKING KAMAR</h1>
+
+    <div class="month">📅 OKTOBER 2026</div>
+
+    <table>
+        <thead>
+            <tr>
+                <th style="width: 15%;">Tanggal</th>
+                <th style="width: 25%;">Nama Tamu</th>
+                <th style="width: 60%;">Catatan & Informasi</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>17 Okt</td>
+                <td>Vacka / Rauna</td>
+                <td><span class="label">Staf</span> Check-in staf</td>
+            </tr>
+            <tr>
+                <td>19 Okt</td>
+                <td>Kacka / Rauna</td>
+                <td><span class="label">Staf</span> Check-in staf</td>
+            </tr>
+            <tr>
+                <td>20–21 Okt</td>
+                <td>Marc</td>
+                <td>
+                    <strong>Check-in:</strong> 27 Okt 2026 · <strong>Check-out:</strong> 29 Okt 2026<br>
+                    <strong>Telepon:</strong> +45 8126 1068<br>
+                    <strong>Transport:</strong> Tiba bandara 15:15, private transfer<br>
+                    <div class="note">NB: Tamu pulang 27 Sep, tiba kembali 27 Okt</div>
+                </td>
+            </tr>
+            <tr>
+                <td>21–23 Okt</td>
+                <td>Morgan Brooks</td>
+                <td>
+                    <strong>Telepon:</strong> +44 7945 840 0144<br>
+                    <strong>Transport:</strong> Pick-up bandara 15:15<br>
+                    <strong>Paket:</strong> 1 malam menginap + 2 hari tour<br>
+                    <div class="note">Permintaan: Tour mulai pukul 10.00 pagi</div>
+                </td>
+            </tr>
+            <tr>
+                <td>24–29 Okt</td>
+                <td>Morgan Brooks</td>
+                <td>
+                    <strong>Aktivitas:</strong> 1 hari trekking + kegiatan lainnya<br>
+                    <div class="note">NB: 2 hari trekking, dan kegiatan lainnya</div>
+                </td>
+            </tr>
+            <tr>
+                <td>30–31 Okt</td>
+                <td>Marc</td>
+                <td>
+                    <strong>Periode ke-2:</strong> 30–31 Okt 2026<br>
+                    <div class="note">Lanjutan pemesanan sebelumnya</div>
+                </td>
+            </tr>
+            <tr>
+                <td>—</td>
+                <td>Shahnial Hidayat</td>
+                <td><strong>Telepon:</strong> 0821-2469-3827</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="add-btn">
+        <button onclick="alert('Fitur tambah data bisa ditambahkan nanti! 😊')">➕ Tambah Booking Baru</button>
+    </div>
+</div>
+
+</body>
+</html>
